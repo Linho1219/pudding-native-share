@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">布丁原生分享</string>
+    <string name="app_description">用系统分享面板发送布丁扫描导出的文件和图片。</string>
+</resources>
